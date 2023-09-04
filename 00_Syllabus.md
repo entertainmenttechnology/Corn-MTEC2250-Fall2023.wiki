@@ -17,7 +17,7 @@ Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2023]
 Slack: [https://mtec2250-fa23-f.slack.com/](https://mtec2250-fa23-f.slack.com/)  
 Email: [joshua.corn65@citytech.cuny.edu](mailto:joshua.corn65@citytech.cuny.edu)  
 Office hours: Fridays 2-3PM + by appointment 
-Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-mtec](https://calendly.com/jcorn-mtec)
+Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-officehours](https://calendly.com/jcorn-officehours)
 
 ### COURSE DESCRIPTION
 
