@@ -281,12 +281,12 @@ WEEKLY ASSIGNMENT
 **WEEK 11: F 11/10**  
 TOPIC  
 
-* Making things move  
-* Mechanical movements (cams, gears, ratchets)  
+* Manufacturing techniques  
+* Molds and casting demonstration 
 
 LAB
 
-* Mechanical movement lab  
+* Molds and casting lab  
 * Final project concept review
 
 WEEKLY ASSIGNMENT  
@@ -296,12 +296,12 @@ WEEKLY ASSIGNMENT
 **WEEK 12: F 11/17**  
 TOPIC  
 
-* Manufacturing techniques  
-* Molds and casting demonstration 
+* Making things move  
+* Mechanical movements (cams, gears, ratchets)  
 
 LAB
 
-* Molds and casting lab
+* Mechanical movement lab
 * Final project work
 
 WEEKLY ASSIGNMENT  
